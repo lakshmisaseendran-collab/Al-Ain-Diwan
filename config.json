@@ -1,0 +1,30 @@
+{
+  "_readme": "Fill base_url/project_id, put your token in the PRISM_TOKEN environment variable. Endpoints marked UNCONFIRMED are guesses - check them in DevTools > Network.",
+  "base_url": "https://qa-alain-diwan.saal.ai/api/v1",
+  "project_id": "7e2d3342-0892-4078-bb93-2b30c2278ef7",
+  "token": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJRTk5WMGhYdWlYN3VQS2w3MFlVME5ja0pmaE1XV2V2U081ZDZ2NDRONHJzIn0.eyJleHAiOjE3OTYxNjMyOTksImlhdCI6MTc5NjEyNzI5OSwiYXV0aF90aW1lIjoxNzk2MTA1Mjk4LCJqdGkiOiJiOTk1MmI2MC03ZjYyLTRkMjEtODE0Ny02YTM0M2JlMDY1NmQiLCJpc3MiOiJodHRwczovL2RhdGFwcmlzbTM2MC1kZXYuZGlnaXh0LmFlL2F1dGgvcmVhbG1zL0RhdGFsYWtlIiwiYXVkIjpbImRhdGFwcmlzbSIsImRhdGFsYWtlLWNsaWVudCIsImFsLWFpbi1kaXdhbi1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjYyMDhiZWM3LTc5Y2YtNDk4ZC1hMmEwLTIzNzllN2UxMjdjZCIsInR5cCI6IkJlYXJlciIsImF6cCI6ImFsLWFpbi1kaXdhbi11aSIsIm5vbmNlIjoiMmEyYTI0ZGEtYjJlNy00NjkzLTllMDYtYWZiYTkxMTkzZGIyIiwic2Vzc2lvbl9zdGF0ZSI6ImEwYmQ2NjUxLTg5YmItNGVkMC04YTQ5LTFlNTE2YzUyYzIwMiIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi1hbGFpbi1kaXdhbi5zYWFsLmFpIiwiaHR0cHM6Ly9xYS1hbGFpbi1kaXdhbi5zYWFsLmFpIiwiaHR0cDovL2xvY2FsaG9zdDozMDAwIl0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJkZWZhdWx0LXJvbGVzLWRpZ2l4dCIsIm9mZmxpbmVfYWNjZXNzIiwidW1hX2F1dGhvcml6YXRpb24iXX0sInJlc291cmNlX2FjY2VzcyI6eyJkYXRhcHJpc20iOnsicm9sZXMiOlsic3Rld2FyZCIsImFuYWx5c3QiXX0sImRhdGFsYWtlLWNsaWVudCI6eyJyb2xlcyI6WyJkYXRhX2FuYWx5c3QiLCJiaWdkYXRhX2VuZ2luZWVyIiwiYWRtaW4iLCJkYXRhX3NjaWVudGlzdCJdfSwiYWwtYWluLWRpd2FuLWNsaWVudCI6eyJyb2xlcyI6WyJCVVNJTkVTU19VU0VSIl19LCJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6Im9wZW5pZCBvZmZsaW5lX2FjY2VzcyBlbWFpbCBwcm9maWxlIiwic2lkIjoiYTBiZDY2NTEtODliYi00ZWQwLThhNDktMWU1MTZjNTJjMjAyIiwibGFzdF9uYW1lX2FyIjoiQnVzaW5lc3NVc2VyMTExIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJMYWtzaG1pIEJ1c2luZXNzVXNlcjExMSIsImdyb3VwcyI6WyJhbGFpbi1kaXdhbiJdLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJidXNpbmVzc3VzZXIxMTFAZ21haWwuY29tIiwiZ2l2ZW5fbmFtZSI6Ikxha3NobWkiLCJmaXJzdF9uYW1lX2FyIjoiTGFrc2htaSIsImZhbWlseV9uYW1lIjoiQnVzaW5lc3NVc2VyMTExIiwiZW1haWwiOiJidXNpbmVzc3VzZXIxMTFAZ21haWwuY29tIn0.kmxIiymEyqc1pAvWyIGtWaKiz1XcU69CNiFXKHEI7J8Tppfo1yUFb-3Ngs5a23zOTHwXP6qYmA2AbMcDvUctZI2duSTYhNrDl0R9XB1ZL3GplhS5cmvtPjZn4XUwE3FCHfOO8dkZKp-j6N5Y3kjSsmFudq8ZU1FwUB-GSBoZsXjMDn9LBTvhDxHaFUwZIOi7GeZYVR6y6P5Qu8ayfVbrRU4T3_OZRlXEdKsnYRk-MtorVGsP0V33PscOrQhSWYte3A0w8M0o7J5aWqS2RNneFKopp4TohhI8jKW_mH86ws7Ly2LlqT2ScwQlBXPCBIy2OyPOkP6GqVZm8hRU0vm3jA",
+  "extra_headers": {},
+  "verify_ssl": true,
+
+  "endpoints": {
+    "list_chats":       "GET {base}/projects/{project_id}/chats?limit=100&offset=0",
+    "get_chat":         "GET {base}/projects/{project_id}/chats/{chat_id}",
+    "get_events":       "GET {base}/projects/{project_id}/chats/{chat_id}/events",
+    "get_events_after": "GET {base}/projects/{project_id}/chats/{chat_id}/events?afterId={after_id}",
+    "create_chat":      "POST {base}/projects/{project_id}/chats",
+    "send_message":     "POST {base}/projects/{project_id}/chats/{chat_id}/messages"
+  },
+  "_unconfirmed": ["get_chat", "get_events", "get_events_after", "create_chat", "send_message", "create_chat_body", "send_message_body"],
+
+  "create_chat_body":  {"title": "{title}"},
+  "send_message_body": {"content": "{question}", "mode": "fast"},
+  "chat_id_path":      "data.id",
+  "run_status_path":   "data.runStatus",
+  "done_statuses":     ["completed"],
+  "failed_statuses":   ["failed", "error", "cancelled"],
+  "answer_path":       "",
+
+  "poll_seconds": 5,
+  "timeout_seconds": 300,
+  "pause_between_questions": 2
+}

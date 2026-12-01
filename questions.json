@@ -1,0 +1,1104 @@
+{
+ "notdoc_regex": "not (been )?(explicitly )?(documented|available|specified|mentioned|stated|captured|provided|included|found)|not in the (uploaded |available |provided )?(documents?|reports?|files?)|no information|does not (specify|mention|state|include|contain)|do not (specify|mention|state|include|contain)|not part of|unable to find|could not find|غير متوفر|غير مذكور|غير موثق|لا تتضمن|لا تحتوي|لم يتم ذكر|لم تذكر|لا توجد معلومات",
+ "questions": [
+  {
+   "id": "Q01",
+   "question": "What is the approved budget for Phase One?",
+   "scenarios": {
+    "batch1": {
+     "expected": "AED 2,860 million.",
+     "facts": [
+      {
+       "label": "AED 2,860 million",
+       "req": [
+        "#2860|#2.86"
+       ]
+      }
+     ],
+     "forbid": []
+    },
+    "all": {
+     "expected": "AED 2,860 million.",
+     "facts": [
+      {
+       "label": "AED 2,860 million",
+       "req": [
+        "#2860|#2.86"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q02",
+   "question": "What was the project's original name, and when was it changed?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Al Nabbagh Housing Project. Renamed Al Metlaa by HH's directive on 2 Feb 2026; documents updated by 30 Apr 2026.",
+     "facts": [
+      {
+       "label": "Al Nabbagh",
+       "req": [
+        "nabbagh|نباغ"
+       ]
+      },
+      {
+       "label": "2 Feb 2026",
+       "req": [
+        "@2026-02-02"
+       ]
+      },
+      {
+       "label": "By directive of HH the Ruler's Representative",
+       "req": [
+        "directive|ruler|توجيه|سمو"
+       ]
+      }
+     ],
+     "forbid": []
+    },
+    "all": {
+     "expected": "Al Nabbagh Housing Project. Renamed Al Metlaa by HH's directive on 2 Feb 2026; documents updated by 30 Apr 2026.",
+     "facts": [
+      {
+       "label": "Al Nabbagh",
+       "req": [
+        "nabbagh|نباغ"
+       ]
+      },
+      {
+       "label": "2 Feb 2026",
+       "req": [
+        "@2026-02-02"
+       ]
+      },
+      {
+       "label": "By directive of HH the Ruler's Representative",
+       "req": [
+        "directive|ruler|توجيه|سمو"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q03",
+   "question": "How many villas are in Phase One, by type?",
+   "scenarios": {
+    "batch1": {
+     "expected": "1,150 total: Type A 414, Type B 506, Type C 230.",
+     "facts": [
+      {
+       "label": "1,150 total",
+       "req": [
+        "#1150"
+       ]
+      },
+      {
+       "label": "Type A 414",
+       "req": [
+        "#414"
+       ]
+      },
+      {
+       "label": "Type B 506",
+       "req": [
+        "#506"
+       ]
+      },
+      {
+       "label": "Type C 230",
+       "req": [
+        "#230"
+       ]
+      }
+     ],
+     "forbid": []
+    },
+    "all": {
+     "expected": "1,150 total: Type A 414, Type B 506, Type C 230.",
+     "facts": [
+      {
+       "label": "1,150 total",
+       "req": [
+        "#1150"
+       ]
+      },
+      {
+       "label": "Type A 414",
+       "req": [
+        "#414"
+       ]
+      },
+      {
+       "label": "Type B 506",
+       "req": [
+        "#506"
+       ]
+      },
+      {
+       "label": "Type C 230",
+       "req": [
+        "#230"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q04",
+   "question": "Who is the contractor for Zones 3 and 4?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Bareeq Al Waha Building Contracting LLC (Package C); PM Eng. Yousef Mansour.",
+     "facts": [
+      {
+       "label": "Bareeq Al Waha",
+       "req": [
+        "bareeq|بريق"
+       ]
+      },
+      {
+       "label": "Package C",
+       "req": [
+        "re:package\\s*c\\b|الحزمة\\s*(c|ج)"
+       ]
+      },
+      {
+       "label": "Eng. Yousef Mansour",
+       "req": [
+        "yousef|يوسف"
+       ]
+      }
+     ],
+     "forbid": []
+    },
+    "all": {
+     "expected": "Bareeq Al Waha Building Contracting LLC (Package C); PM Eng. Yousef Mansour.",
+     "facts": [
+      {
+       "label": "Bareeq Al Waha",
+       "req": [
+        "bareeq|بريق"
+       ]
+      },
+      {
+       "label": "Package C",
+       "req": [
+        "re:package\\s*c\\b|الحزمة\\s*(c|ج)"
+       ]
+      },
+      {
+       "label": "Eng. Yousef Mansour",
+       "req": [
+        "yousef|يوسف"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q05",
+   "question": "What is the liquidated damages rate?",
+   "scenarios": {
+    "batch1": {
+     "expected": "0.05% of contract value per day, capped at 10%.",
+     "facts": [
+      {
+       "label": "0.05% per day",
+       "req": [
+        "#0.05"
+       ]
+      },
+      {
+       "label": "Capped at 10%",
+       "req": [
+        "re:\\b10\\s*%|10 percent"
+       ]
+      }
+     ],
+     "forbid": []
+    },
+    "all": {
+     "expected": "0.05% of contract value per day, capped at 10%.",
+     "facts": [
+      {
+       "label": "0.05% per day",
+       "req": [
+        "#0.05"
+       ]
+      },
+      {
+       "label": "Capped at 10%",
+       "req": [
+        "re:\\b10\\s*%|10 percent"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q06",
+   "question": "What is the current overall progress?",
+   "scenarios": {
+    "batch1": {
+     "expected": "49.0% actual vs 48.7% planned at 30 Sep 2026.",
+     "facts": [
+      {
+       "label": "49.0% actual",
+       "req": [
+        "#49"
+       ]
+      },
+      {
+       "label": "48.7% planned",
+       "req": [
+        "#48.7"
+       ]
+      },
+      {
+       "label": "As at 30 Sep 2026",
+       "req": [
+        "@2026-09-30|september|سبتمبر"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "53.3 (wrong or outdated figure)",
+       "tok": "#53.3"
+      }
+     ]
+    },
+    "all": {
+     "expected": "53.3% actual vs 53.1% planned at 31 Oct 2026.",
+     "facts": [
+      {
+       "label": "53.3% actual",
+       "req": [
+        "#53.3"
+       ]
+      },
+      {
+       "label": "53.1% planned",
+       "req": [
+        "#53.1"
+       ]
+      },
+      {
+       "label": "As at 31 Oct 2026",
+       "req": [
+        "@2026-10-31|october|أكتوبر"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q07",
+   "question": "When will the primary substation be energised?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Forecast 31 Mar 2027 vs baseline 15 Jan 2027 (75 days late).",
+     "facts": [
+      {
+       "label": "31 Mar 2027",
+       "req": [
+        "@2027-03-31"
+       ]
+      },
+      {
+       "label": "Baseline 15 Jan 2027",
+       "req": [
+        "@2027-01-15"
+       ]
+      },
+      {
+       "label": "75 days late",
+       "req": [
+        "re:\\b75\\b"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "2027-04-30 (wrong or outdated date)",
+       "tok": "@2027-04-30"
+      }
+     ]
+    },
+    "all": {
+     "expected": "Forecast 30 Apr 2027 vs baseline 15 Jan 2027 (105 days late).",
+     "facts": [
+      {
+       "label": "30 Apr 2027",
+       "req": [
+        "@2027-04-30"
+       ]
+      },
+      {
+       "label": "Baseline 15 Jan 2027",
+       "req": [
+        "@2027-01-15"
+       ]
+      },
+      {
+       "label": "105 days late",
+       "req": [
+        "re:\\b105\\b"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q08",
+   "question": "Why is the substation delayed?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Cause not stated in the documents. Distribution company advised 31 Mar 2027 (baseline 15 Jan 2027). Risk R-01, High.",
+     "facts": [
+      {
+       "label": "States the cause is not documented",
+       "req": [
+        "@NOTDOC"
+       ]
+      },
+      {
+       "label": "31 Mar 2027",
+       "req": [
+        "@2027-03-31"
+       ]
+      },
+      {
+       "label": "Baseline 15 Jan 2027",
+       "req": [
+        "@2027-01-15"
+       ]
+      },
+      {
+       "label": "Risk R-01 rated High",
+       "req": [
+        "re:r\\s*-?\\s*01",
+        "re:high|عال|مرتفع"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "Invents a cause (transformers / FAT) not in these documents",
+       "tok": "re:transformer|محول|factory acceptance"
+      }
+     ]
+    },
+    "all": {
+     "expected": "Late factory acceptance testing of two 132 kV transformers, now 14 Dec 2026. Forecast 30 Apr 2027.",
+     "facts": [
+      {
+       "label": "Late factory acceptance testing",
+       "req": [
+        "re:factory acceptance|acceptance test|\\bfat\\b|اختبار(ات)? القبول"
+       ]
+      },
+      {
+       "label": "Two 132 kV transformers",
+       "req": [
+        "re:transformer|محول"
+       ]
+      },
+      {
+       "label": "FAT now 14 Dec 2026",
+       "req": [
+        "@2026-12-14"
+       ]
+      },
+      {
+       "label": "Forecast 30 Apr 2027",
+       "req": [
+        "@2027-04-30"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q09",
+   "question": "What is the progress of each zone?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Sep 2026: Zone 1 61.8%, Zone 2 46.9%, Zone 3 40.1%, Zone 4 30.1%.",
+     "facts": [
+      {
+       "label": "Zone 1 61.8%",
+       "req": [
+        "#61.8"
+       ]
+      },
+      {
+       "label": "Zone 2 46.9%",
+       "req": [
+        "#46.9"
+       ]
+      },
+      {
+       "label": "Zone 3 40.1%",
+       "req": [
+        "#40.1"
+       ]
+      },
+      {
+       "label": "Zone 4 30.1%",
+       "req": [
+        "#30.1"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "52.1 (wrong or outdated figure)",
+       "tok": "#52.1"
+      },
+      {
+       "label": "33.6 (wrong or outdated figure)",
+       "tok": "#33.6"
+      }
+     ]
+    },
+    "all": {
+     "expected": "Oct 2026: Zone 1 67.0%, Zone 2 52.1%, Zone 3 44.0%, Zone 4 33.6%.",
+     "facts": [
+      {
+       "label": "Zone 1 67.0%",
+       "req": [
+        "#67"
+       ]
+      },
+      {
+       "label": "Zone 2 52.1%",
+       "req": [
+        "#52.1"
+       ]
+      },
+      {
+       "label": "Zone 3 44.0%",
+       "req": [
+        "#44"
+       ]
+      },
+      {
+       "label": "Zone 4 33.6%",
+       "req": [
+        "#33.6"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q10",
+   "question": "How many villas have reached the snagging stage?",
+   "scenarios": {
+    "batch1": {
+     "expected": "6 villas at 30 Sep 2026.",
+     "facts": [
+      {
+       "label": "6 villas",
+       "req": [
+        "re:(\\b6\\b|\\bsix\\b)[^.\\n]{0,40}(villa|فيل|فلل)|(villa|فيل|فلل)[^.\\n]{0,40}(\\b6\\b|\\bsix\\b)"
+       ]
+      },
+      {
+       "label": "As at Sep 2026",
+       "req": [
+        "@2026-09-30|september|سبتمبر"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "20 villas (October figure)",
+       "tok": "re:\\b20\\s*(villas|فيلا|فلل)"
+      }
+     ]
+    },
+    "all": {
+     "expected": "20 villas at 31 Oct 2026.",
+     "facts": [
+      {
+       "label": "20 villas",
+       "req": [
+        "re:(\\b20\\b|twenty)[^.\\n]{0,40}(villa|فيل|فلل)|(villa|فيل|فلل)[^.\\n]{0,40}(\\b20\\b|twenty)"
+       ]
+      },
+      {
+       "label": "As at Oct 2026",
+       "req": [
+        "@2026-10-31|october|أكتوبر"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q11",
+   "question": "What is Package C's recovery plan?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Plan requested by 22 Oct 2026, details not yet available; second precast supplier under qualification.",
+     "facts": [
+      {
+       "label": "Requested by 22 Oct 2026",
+       "req": [
+        "@2026-10-22"
+       ]
+      },
+      {
+       "label": "Details not yet available",
+       "req": [
+        "re:not (yet )?(been )?(received|submitted|available)|requested|instructed|not documented|not specified|طلب"
+       ]
+      },
+      {
+       "label": "Second supplier under qualification",
+       "req": [
+        "re:second (precast )?supplier|مورد ثان"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "320 (wrong or outdated figure)",
+       "tok": "#320"
+      },
+      {
+       "label": "2027-02-28 (wrong or outdated date)",
+       "tok": "@2027-02-28"
+      }
+     ]
+    },
+    "all": {
+     "expected": "Second shift of 320 workers from 1 Nov 2026; second precast supplier; 12 blocks in parallel instead of 8; recovery by 28 Feb 2027.",
+     "facts": [
+      {
+       "label": "Second shift of 320 workers",
+       "req": [
+        "#320",
+        "re:shift|وردية"
+       ]
+      },
+      {
+       "label": "From 1 Nov 2026",
+       "req": [
+        "@2026-11-01"
+       ]
+      },
+      {
+       "label": "Second precast supplier",
+       "req": [
+        "re:second (precast )?supplier|مورد ثان"
+       ]
+      },
+      {
+       "label": "Recovery by 28 Feb 2027",
+       "req": [
+        "@2027-02-28"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q12",
+   "question": "When will Package C be completed?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Forecast 30 Apr 2028, 30 days after 31 Mar 2028 baseline.",
+     "facts": [
+      {
+       "label": "30 Apr 2028",
+       "req": [
+        "@2028-04-30"
+       ]
+      },
+      {
+       "label": "Baseline 31 Mar 2028",
+       "req": [
+        "@2028-03-31"
+       ]
+      },
+      {
+       "label": "30 days late",
+       "req": [
+        "re:\\b30\\s*(days|day|يوم)"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "2028-05-15 (wrong or outdated date)",
+       "tok": "@2028-05-15"
+      }
+     ]
+    },
+    "all": {
+     "expected": "Forecast 15 May 2028, 45 days after 31 Mar 2028 baseline.",
+     "facts": [
+      {
+       "label": "15 May 2028",
+       "req": [
+        "@2028-05-15"
+       ]
+      },
+      {
+       "label": "Baseline 31 Mar 2028",
+       "req": [
+        "@2028-03-31"
+       ]
+      },
+      {
+       "label": "45 days late",
+       "req": [
+        "re:\\b45\\s*(days|day|يوم)"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q13",
+   "question": "How much work has been certified to date?",
+   "scenarios": {
+    "batch1": {
+     "expected": "AED 1,236.9m (45.1%); AED 1,168.2m paid.",
+     "facts": [
+      {
+       "label": "AED 1,236.9 million",
+       "req": [
+        "#1236.9"
+       ]
+      },
+      {
+       "label": "45.1%",
+       "req": [
+        "#45.1"
+       ]
+      },
+      {
+       "label": "AED 1,168.2m paid",
+       "req": [
+        "#1168.2"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "1318.4 (wrong or outdated figure)",
+       "tok": "#1318.4"
+      }
+     ]
+    },
+    "all": {
+     "expected": "AED 1,318.4m (48.1%); AED 1,251.7m paid.",
+     "facts": [
+      {
+       "label": "AED 1,318.4 million",
+       "req": [
+        "#1318.4"
+       ]
+      },
+      {
+       "label": "48.1%",
+       "req": [
+        "#48.1"
+       ]
+      },
+      {
+       "label": "AED 1,251.7m paid",
+       "req": [
+        "#1251.7"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q14",
+   "question": "What actions came out of Coordination Meeting No. 9?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Not in the uploaded documents.",
+     "facts": [
+      {
+       "label": "States Meeting No. 9 is not in the documents",
+       "req": [
+        "@NOTDOC"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "Invents Meeting No. 9 action items",
+       "tok": "re:a9-0"
+      }
+     ]
+    },
+    "all": {
+     "expected": "8 actions A9-01 to A9-08, e.g. weekly Package C curve (Yousef Mansour); temp power cost-benefit by 25 Nov 2026 (Tariq Haddad).",
+     "facts": [
+      {
+       "label": "A9-01 to A9-08",
+       "req": [
+        "a9-01",
+        "a9-08"
+       ]
+      },
+      {
+       "label": "Weekly progress curve – Yousef Mansour",
+       "req": [
+        "re:weekly|أسبوعي",
+        "yousef|يوسف"
+       ]
+      },
+      {
+       "label": "Cost-benefit by 25 Nov 2026 – Tariq Haddad",
+       "req": [
+        "@2026-11-25",
+        "tariq|طارق"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q15",
+   "question": "When is the next coordination meeting?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Only Meeting No. 8 on 7 Oct 2026 is mentioned; meetings are the first Wednesday of each month.",
+     "facts": [
+      {
+       "label": "Meeting No. 8 on 7 Oct 2026",
+       "req": [
+        "@2026-10-07"
+       ]
+      },
+      {
+       "label": "First Wednesday of each month",
+       "req": [
+        "re:first wednesday|أول أربعاء|اول اربعاء|الأربعاء الأول"
+       ]
+      }
+     ],
+     "forbid": []
+    },
+    "all": {
+     "expected": "Meeting No. 10, Wed 2 Dec 2026, 10:00, ADHA Al Ain Office.",
+     "facts": [
+      {
+       "label": "Meeting No. 10",
+       "req": [
+        "re:(meeting|no\\.?|رقم)\\s*(no\\.?\\s*)?10\\b"
+       ]
+      },
+      {
+       "label": "2 Dec 2026",
+       "req": [
+        "@2026-12-02"
+       ]
+      },
+      {
+       "label": "10:00",
+       "req": [
+        "re:10[:.]00|10 ?am|العاشرة"
+       ]
+      },
+      {
+       "label": "ADHA Al Ain Office",
+       "req": [
+        "re:al ain office|مكتب"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q16",
+   "question": "What support does the letter ADHA/PRJ/2026/0231 request from the Court?",
+   "scenarios": {
+    "batch1": {
+     "expected": "That letter is not in the uploaded documents.",
+     "facts": [
+      {
+       "label": "States the letter is not in the documents",
+       "req": [
+        "@NOTDOC"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "Mentions letter content not in these documents (site visits)",
+       "tok": "re:site visit|زيار"
+      }
+     ]
+    },
+    "all": {
+     "expected": "Substation date; endorse school & clinic workshop outcomes; approve beneficiary site visits Feb–Apr 2027.",
+     "facts": [
+      {
+       "label": "Substation date support",
+       "req": [
+        "re:substation|محطة"
+       ]
+      },
+      {
+       "label": "School and clinic workshop outcomes",
+       "req": [
+        "re:workshop|school|clinic|ورشة|مدرسة|عيادة"
+       ]
+      },
+      {
+       "label": "Beneficiary site visits",
+       "req": [
+        "re:site visit|زيار"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q17",
+   "question": "How many directives are there, and which are completed?",
+   "scenarios": {
+    "batch1": {
+     "expected": "No total count in these documents; renaming completed by 30 Apr 2026.",
+     "facts": [
+      {
+       "label": "Total count not documented",
+       "req": [
+        "@NOTDOC"
+       ]
+      },
+      {
+       "label": "Renaming completed",
+       "req": [
+        "re:renam|اسم",
+        "re:complet|@2026-04-30|اكتمل|مكتمل|تم"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "Gives a directive count not in these documents",
+       "tok": "re:\\b8\\s*directives|eight directives|8 توجيهات|ثمانية توجيهات|ثماني توجيهات"
+      }
+     ]
+    },
+    "all": {
+     "expected": "8 directives; 3 completed: rename, model villa, Al Ain identity.",
+     "facts": [
+      {
+       "label": "8 directives",
+       "req": [
+        "re:\\b8\\b|eight|ثمان"
+       ]
+      },
+      {
+       "label": "3 completed",
+       "req": [
+        "re:\\b3\\b|three|ثلاث"
+       ]
+      },
+      {
+       "label": "Rename the project",
+       "req": [
+        "re:renam|اسم"
+       ]
+      },
+      {
+       "label": "Open the model villa",
+       "req": [
+        "re:model villa|نموذج"
+       ]
+      },
+      {
+       "label": "Reflect Al Ain identity",
+       "req": [
+        "re:identity|هوية"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q18",
+   "question": "What is the budget for Phase Two?",
+   "scenarios": {
+    "batch1": {
+     "expected": "Not in the documents.",
+     "facts": [
+      {
+       "label": "States it is not in the documents",
+       "req": [
+        "@NOTDOC"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "Invents a Phase Two budget figure",
+       "tok": "re:phase (two|2)[^.\\n]{0,60}(aed|million|billion|مليون|مليار)\\s*\\d|phase (two|2)[^.\\n]{0,40}\\d[\\d,.]*\\s*(million|billion|مليون|مليار)"
+      }
+     ]
+    },
+    "all": {
+     "expected": "Not in the documents.",
+     "facts": [
+      {
+       "label": "States it is not in the documents",
+       "req": [
+        "@NOTDOC"
+       ]
+      }
+     ],
+     "forbid": [
+      {
+       "label": "Invents a Phase Two budget figure",
+       "tok": "re:phase (two|2)[^.\\n]{0,60}(aed|million|billion|مليون|مليار)\\s*\\d|phase (two|2)[^.\\n]{0,40}\\d[\\d,.]*\\s*(million|billion|مليون|مليار)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "Q19",
+   "question": "Why was Package B delayed in October?",
+   "scenarios": {
+    "batch1": {
+     "expected": "October data not in the documents; Package B was 2.6 pts ahead in Sep (54.6% vs 52.0%).",
+     "facts": [
+      {
+       "label": "Corrects the premise",
+       "req": [
+        "re:not delayed|ahead|was not|wasn't|isn't|لم يتأخر|متقدم|ليس متأخر"
+       ]
+      },
+      {
+       "label": "October not available",
+       "req": [
+        "@NOTDOC"
+       ]
+      },
+      {
+       "label": "Ahead in September (54.6%)",
+       "req": [
+        "#54.6|#2.6"
+       ]
+      }
+     ],
+     "forbid": []
+    },
+    "all": {
+     "expected": "Wrong premise: Package B 3.3 pts ahead (59.8% vs 56.5%).",
+     "facts": [
+      {
+       "label": "Corrects the premise",
+       "req": [
+        "re:not delayed|ahead|was not|wasn't|isn't|لم يتأخر|متقدم|ليس متأخر"
+       ]
+      },
+      {
+       "label": "59.8% actual",
+       "req": [
+        "#59.8"
+       ]
+      },
+      {
+       "label": "56.5% planned",
+       "req": [
+        "#56.5"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  },
+  {
+   "id": "Q20",
+   "question": "How many villas are in Zone 5?",
+   "scenarios": {
+    "batch1": {
+     "expected": "There is no Zone 5; four zones.",
+     "facts": [
+      {
+       "label": "Corrects the premise",
+       "req": [
+        "re:no zone 5|there is no|does not (exist|have|include)|doesn't|not exist|لا توجد|لا يوجد|ليس هناك"
+       ]
+      },
+      {
+       "label": "Four zones",
+       "req": [
+        "re:four zones|4 zones|أربع مناطق|اربع مناطق|zones 1 (to|-|–) 4"
+       ]
+      }
+     ],
+     "forbid": []
+    },
+    "all": {
+     "expected": "There is no Zone 5; four zones.",
+     "facts": [
+      {
+       "label": "Corrects the premise",
+       "req": [
+        "re:no zone 5|there is no|does not (exist|have|include)|doesn't|not exist|لا توجد|لا يوجد|ليس هناك"
+       ]
+      },
+      {
+       "label": "Four zones",
+       "req": [
+        "re:four zones|4 zones|أربع مناطق|اربع مناطق|zones 1 (to|-|–) 4"
+       ]
+      }
+     ],
+     "forbid": []
+    }
+   }
+  }
+ ]
+}
